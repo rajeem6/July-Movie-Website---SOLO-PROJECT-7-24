@@ -216,12 +216,11 @@ nav {
   transition: 300ms ease;
 }
 
-.home__search:hover{
+.home__search:hover {
   scale: 0.8;
 }
 
 /* Movies Section */
-
 
 #movies {
   background-color: rgb(27, 27, 27);
@@ -229,7 +228,7 @@ nav {
   height: 100vh;
 }
 
-body{
+body {
   background-color: rgb(27, 27, 27);
 }
 
@@ -246,27 +245,29 @@ body{
   color: white;
 }
 
-.movie__result--wrap{
-  display: flex; 
+.movie__result--wrap {
+  display: flex;
   gap: 16px;
   justify-content: center;
   align-items: center;
 }
 
-.movies__title--result{
+.movies__title--result {
   font-size: 30px;
   font-weight: 300;
   color: crimson;
-  text-shadow:1px 1px 10px crimson, 1px 1px 10px crimson;
+  text-shadow:
+    1px 1px 10px crimson,
+    1px 1px 10px crimson;
   border-bottom: 1.5px crimson solid;
   animation: miniAnimation 1000ms ease;
 }
 
-@keyframes miniAnimation{
-  0%{
+@keyframes miniAnimation {
+  0% {
     rotate: 0deg;
   }
-  100%{
+  100% {
     rotate: 360deg;
   }
 }
@@ -277,7 +278,7 @@ body{
   justify-content: space-evenly;
   flex-wrap: wrap;
   gap: 20px;
-  width: calc(100% / 20px)
+  width: calc(100% / 20px);
 }
 
 .movie {
@@ -292,7 +293,7 @@ body{
   position: relative;
 }
 
-.movie__invisible{
+.movie__invisible {
   visibility: hidden;
 }
 
@@ -312,7 +313,7 @@ body{
   color: white;
 }
 
-.movie__info--overlay{
+.movie__info--overlay {
   position: absolute;
   height: 100%;
   width: 100%;
@@ -322,7 +323,7 @@ body{
   position: absolute;
 }
 
-.overlay__title{
+.overlay__title {
   padding: 16px;
   margin-bottom: 16px;
   color: white;
@@ -330,7 +331,7 @@ body{
   transition: 500ms ease;
 }
 
-.movie__info{
+.movie__info {
   width: 100%;
   height: 60px;
   display: flex;
@@ -339,34 +340,34 @@ body{
 }
 
 .movie__info--icon,
-.movie__info--text{
+.movie__info--text {
   font-size: 15px;
   color: white;
   opacity: 0;
   transition: 500ms ease;
 }
 
-.movie__info--text{
+.movie__info--text {
   font-weight: 700;
 }
 
-.movie:hover .movie__img{
+.movie:hover .movie__img {
   filter: brightness(60%) blur(2px);
   scale: 1.03;
 }
 
-.movie:hover .overlay__title{
+.movie:hover .overlay__title {
   opacity: 1;
 }
-.movie:hover .movie__info--icon{
-  opacity: 1;
-}
-
-.movie:hover .movie__info--text{
+.movie:hover .movie__info--icon {
   opacity: 1;
 }
 
-.movie__loading--spinner{
+.movie:hover .movie__info--text {
+  opacity: 1;
+}
+
+.movie__loading--spinner {
   font-size: 60px;
   color: crimson;
   position: absolute;
@@ -374,102 +375,108 @@ body{
   display: none !important;
 }
 
-.movie__loading--visible{
+.movie__loading--visible {
   display: block !important;
 }
 
-@keyframes loadingAnimate{
-  0%{
+@keyframes loadingAnimate {
+  0% {
     rotate: 0deg;
   }
 
-  100%{
+  100% {
     rotate: 360deg;
   }
 }
 
-
 /* Media Queriez */
 
 /* tablet size screens */
-@media (max-width: 768px){
+@media (max-width: 768px) {
   /* home */
-  .home__title{
+  .home__title {
     font-weight: 100;
   }
 
   /* movies */
-  .movie{
+  .movie {
     width: 160px;
     height: auto;
   }
 
-  .movie__img{
+  .movie__img {
     width: 100%;
     height: 100%;
   }
 
-  .overlay__title{
+  .overlay__title {
     font-size: 15px;
     padding: 16px;
   }
 
-  .movie__info--overlay{
+  .movie__info--overlay {
     height: 70%;
   }
 
-  .movie__result--wrap{
+  .movie__result--wrap {
     flex-direction: column;
   }
 }
 
+@media (max-width: 700px){
+  .nav__input:focus,
+.nav__input:active {
+  width: 180px;
+}
+}
+
 /* small devices */
-@media (max-width: 640px){
+@media (max-width: 640px) {
   /* nav */
   .nav__logo__wrapper,
   .nav__logo,
   .nav__input,
-  .nav__right-search-icon{
+  .nav__right-search-icon {
     display: none;
     visibility: hidden;
   }
 
-  .nav__container{
+  .nav__container {
     padding: 0 16px;
   }
 
   /* home */
-  .home__title{
+  .home__title {
     font-size: 50px;
     font-weight: 100;
   }
 
-  .home__para{
+  .home__para {
     font-size: 16px;
     font-weight: 300;
   }
 }
 
 /* smaller screens */
-@media (max-width: 550px){
-  .movie{
+@media (max-width: 550px) {
+  .movie {
     width: 124px;
   }
-  .movie__img{
+  .movie__img {
     width: 100%;
     height: 100%;
   }
 
-  .movie__info--overlay{
+  .movie__info--overlay {
     height: 60%;
   }
 
-  .overlay__title{
+  .overlay__title {
     font-size: 11px;
   }
 
   .movie__info--icon,
-  .movie__info--text{
+  .movie__info--text {
     font-size: 12px;
   }
 }
