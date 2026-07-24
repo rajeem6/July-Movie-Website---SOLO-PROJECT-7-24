@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ticket+</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js"></script>
+    <script
+      src="https://kit.fontawesome.com/9d1eda6d62.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- navigation -->
+
+    <nav>
+      <div class="nav__container">
+        <div class="nav__left">
+          <div class="nav__logo__wrapper">
+            <img src="assets/movielogo.png" alt="" class="nav__logo" />
+          </div>
+          <a href="" class="nav__link">Home</a>
+          <a href="" class="nav__link">Contact</a>
+        </div>
+        <div class="nav__right">
+          <div class="nav__input--wrapper">
+            <input
+              type="text"
+              placeholder="Find a movie"
+              class="nav__input"
+              onkeyup="searchMovie(event)"
+            />
+            <i
+              class="fa-solid fa-magnifying-glass nav__right-search-icon"
+              onclick="navSearchActive()"
+            ></i>
+          </div>
+          <button class="nav__right-settings">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- home -->
+
+    <header id="home">
+      <div class="container">
+        <div class="row home__row">
+          <h1 class="home__title">Ticket<span class="red">+</span></h1>
+          <p class="home__para">
+            With over <span class="red">3000</span> movies on Ticket<span
+              class="red small-special"
+              >+</span
+            >, the possibilities are endless!
+          </p>
+          <div class="home__search__wrapper">
+            <input type="text" class="home__input" placeholder="Find a movie" onkeyup="searchMovie(event)"/>
+            <i
+              class="fa-solid fa-magnifying-glass home__search"
+              onclick="homeInputClick()"
+            ></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- main -->
+    <main>
+      <section id="movies">
+        <div class="container">
+          <div class="row movies__row">
+            <div class="movie__result--wrap">
+              <h2 class="movies__title">Search results for:</h2>
+              <h2 class="movies__title--result"></h2>
+            </div>
+            <div class="movies__wrapper">
+              <i class="fa-solid fa-spinner movie__loading--spinner"></i>
+              <div class="movie">
+                <img src="assets/postertest.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">Guardians</h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title"
+                    >Guardians of the Galaxy Vol. 2</span
+                  >
+                </div>
+              </div>
+              <div class="movie">
+                <img src="assets/postertest2.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">Avengers</h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title">Avengers</span>
+                </div>
+              </div>
+              <div class="movie">
+                <img src="assets/postertest3.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">Spider-man: Homecoming</h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title">Spider-man: Homecoming</span>
+                </div>
+              </div>
+              <div class="movie">
+                <img src="assets/postertest4.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">Minions: Rise of Gru</h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title">Minions: Rise of Gru</span>
+                </div>
+              </div>
+              <div class="movie">
+                <img src="assets/postertest5.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">
+                    Spider-man: Into the Spider-Verse
+                  </h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title"
+                    >Spider-man: Into the Spider-Verse</span
+                  >
+                </div>
+              </div>
+              <div class="movie">
+                <img src="assets/postertest6.jpg" alt="" class="movie__img" />
+                <div class="movie__info--overlay">
+                  <h3 class="overlay__title">Nope</h3>
+                  <div class="movie__info movie__info1">
+                    <i class="fa-solid fa-clock movie__info--icon"></i>
+                    <p class="movie__info--text">136m</p>
+                  </div>
+                  <div class="movie__info movie__info2">
+                    <i class="fa-solid fa-star movie__info--icon"></i>
+                    <p class="movie__info--text">4.5</p>
+                  </div>
+                  <div class="movie__info movie__info3">
+                    <i class="fa-solid fa-earth-americas movie__info--icon"></i>
+                    <p class="movie__info--text">English</p>
+                  </div>
+                </div>
+                <div class="movie-description">
+                  <span class="movie__title">Nope</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
